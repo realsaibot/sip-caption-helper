@@ -1566,5 +1566,21 @@
     "category": "Mexique",
     "added": "2026-11-26T09:13:04Z",
     "photo": ""
+  },
+  {
+    "id": "schnieder",
+    "short": "Gordon Schnieder",
+    "full": "Gordon Schnieder, Ministre-président de la Rhénanie-Palatinat",
+    "category": "Allemagne",
+    "added": "2026-12-01T14:59:32Z",
+    "photo": ""
+  },
+  {
+    "id": "rehlinger",
+    "short": "Anke Rehlinger",
+    "full": "Anke Rehlinger, Ministre-présidente de la Sarre",
+    "category": "Allemagne",
+    "added": "2026-12-01T14:59:32Z",
+    "photo": ""
   }
 ]
