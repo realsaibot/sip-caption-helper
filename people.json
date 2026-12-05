@@ -1710,5 +1710,45 @@
     "category": "Luxembourg",
     "added": "2026-12-05T11:23:04Z",
     "photo": ""
+  },
+  {
+    "id": "eicher",
+    "short": "Emile Eicher",
+    "full": "Emile Eicher, Président du Syndicat des villes et communes luxembourgeoises (SYVICOL)",
+    "category": "Luxembourg",
+    "added": "2026-12-05T11:36:07Z",
+    "photo": ""
+  },
+  {
+    "id": "weis",
+    "short": "Christian Weis",
+    "full": "Christian Weis, Bourgmestre de la Ville d'Esch-sur-Alzette",
+    "category": "Luxembourg",
+    "added": "2026-12-05T11:36:07Z",
+    "photo": ""
+  },
+  {
+    "id": "engel",
+    "short": "Paul Engel",
+    "full": "Paul Engel, Bourgmestre de la commune de Groussbus-Wal",
+    "category": "Luxembourg",
+    "added": "2026-12-05T11:36:07Z",
+    "photo": ""
+  },
+  {
+    "id": "karius",
+    "short": "Tim Karius",
+    "full": "Tim Karius, Bourgmestre de la commune de Lenningen",
+    "category": "Luxembourg",
+    "added": "2026-12-05T11:36:07Z",
+    "photo": ""
+  },
+  {
+    "id": "graaff",
+    "short": "Laurent Graaff",
+    "full": "Laurent Graaff, Employé communal, SYVICOL",
+    "category": "Luxembourg",
+    "added": "2026-12-05T11:36:07Z",
+    "photo": ""
   }
 ]
