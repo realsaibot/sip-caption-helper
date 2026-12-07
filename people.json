@@ -1766,5 +1766,29 @@
     "category": "Chine",
     "added": "2026-12-05T13:52:07Z",
     "photo": ""
+  },
+  {
+    "id": "john-lee",
+    "short": "John Lee Ka-chiu",
+    "full": "John Lee Ka-chiu, Chef de l’exécutif de la Région administrative spéciale de Hong Kong",
+    "category": "Hong Kong",
+    "added": "2026-12-07T09:56:13Z",
+    "photo": ""
+  },
+  {
+    "id": "kung",
+    "short": "Leo Kung",
+    "full": "Leo Kung, ancien Consul honoraire de Luxembourg",
+    "category": "Hong Kong",
+    "added": "2026-12-07T09:56:13Z",
+    "photo": ""
+  },
+  {
+    "id": "sixt",
+    "short": "Frank Sixt",
+    "full": "Frank Sixt, Co-directeur général et directeur financier du groupe CK Hutchison Holdings Limited",
+    "category": "Hong Kong",
+    "added": "2026-12-07T09:56:13Z",
+    "photo": ""
   }
 ]
